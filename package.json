@@ -50,17 +50,17 @@
   "pre-commit": "lint-staged",
   "dependencies": {},
   "devDependencies": {
-    "@types/jest": "22.1.x",
-    "@types/zen-observable": "0.5.3",
-    "bundlesize": "0.15.3",
-    "codecov": "3.0.0",
-    "danger": "1.2.0",
-    "lerna": "2.5.1",
-    "lint-staged": "^7.0.0",
-    "pre-commit": "1.2.2",
-    "prettier": "1.8.2",
-    "react-scripts": "^1.1.1",
-    "ts-jest": "21.2.3",
-    "typescript": "2.6.2"
+    "@types/jest": "30.0.0",
+    "@types/zen-observable": "0.8.8",
+    "bundlesize": "1.7.0",
+    "codecov": "4.0.0",
+    "danger": "11.4.0",
+    "lerna": "9.0.7",
+    "lint-staged": "15.4.0",
+    "pre-commit": "3.1.2",
+    "prettier": "3.8.3",
+    "react-scripts": "5.0.1",
+    "ts-jest": "29.4.11",
+    "typescript": "5.4.5"
   }
 }
